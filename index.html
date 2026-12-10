@@ -51,16 +51,14 @@
 </head>
 <body>
   <main class="card">
-    <div class="star" aria-hidden="true">✦ ✧ ✦</div>
-    <h1>A little surprise</h1>
-    <p>このページを開くには<br>暗証番号を入力してください。</p>
+    <div class="star" aria-hidden="true">✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦</div>
+    <p>To open this page, please enter the password.</p>
     <form id="form">
-      <input id="password" type="password" placeholder="暗証番号" autocomplete="off"
+      <input id="password" type="password" placeholder="password" autocomplete="off"
              autocapitalize="off" spellcheck="false" required autofocus>
       <button id="submit" type="submit">OPEN</button>
     </form>
     <div id="message" role="status" aria-live="polite"></div>
-    <div class="foot">MADE WITH LOVE ♡</div>
   </main>
   <script>
     const form = document.getElementById("form");
